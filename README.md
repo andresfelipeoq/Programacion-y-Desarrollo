@@ -1,4 +1,7 @@
-# PROGRAMACIÓN Y DESARROLLO
+
+# LENGUAJES DE PROGRAMACIÓN Y DESARROLLO DE APLICACIONES
+
+https://andresfelipeoq.github.io/Programacion-y-Desarrollo/
 
 Página web educativa sobre lenguajes de programación y desarrollo de aplicaciones.
 
@@ -31,13 +34,5 @@ Etiquetas: `header`, `nav`, `main`, `section`, `article`, `footer`, `h1`, `h2`, 
 - Funciones: `abrir()`, `escribir()`, `esc()`, `limpiar()`
 - Métodos: `map`, `forEach`, `addEventListener`, `querySelectorAll`, `classList.toggle`, `setTimeout`
 
-## Estructura
-```
-index.html
-styles.css
-script.js
-README.md
-```
 
-## Uso
-Descargar o clonar el repositorio y abrir `index.html` en el navegador.
+
