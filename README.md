@@ -19,7 +19,7 @@ Introducción, 20 unidades desplegables (JavaScript, TypeScript, React, Node.js,
 - Efecto de escritura, barra de progreso y animaciones
 - Diseño adaptable a celular, tableta y computador
 
-## Tecnologías
+
 ### HTML5
 Etiquetas: `header`, `nav`, `main`, `section`, `article`, `footer`, `h1`, `h2`, `p`, `a`, `button`, `input`, `ol`, `li`, `pre`, `code`. Atributos: `aria-expanded`, `aria-live`, `data-i`.
 
