@@ -8,7 +8,7 @@ Página web educativa sobre lenguajes de programación y desarrollo de aplicacio
 **Docente:** Ingeniero de Software Andres Felipe Osorio Quintero
 **Cursos:** [YouTube - TecnicosUdeCaldas](https://www.youtube.com/@TecnicosUdeCaldas)
 
-## Contenido
+
 Introducción, 20 unidades desplegables (JavaScript, TypeScript, React, Node.js, Java, Python, R, PHP, Laravel, MySQL, SQL, bases relacionales y NoSQL, Android, Kotlin, REST, GraphQL, frontend, backend e interfaces web) y conclusión.
 
 ## Funcionalidades
